@@ -10,4 +10,18 @@ package modelo;
  */
 public enum Estado {
     
+    RECIBIDO, EN_DIAGNOSTICO, LISTO_ENTREGA;
+    
+    public Estado siguiente() {
+        switch (this) {
+            case RECIBIDO:
+                return EN_DIAGNOSTICO;
+            case EN_DIAGNOSTICO:
+                return LISTO_ENTREGA;
+            default:
+                return null;
+    }
+}
+
+    
 }
