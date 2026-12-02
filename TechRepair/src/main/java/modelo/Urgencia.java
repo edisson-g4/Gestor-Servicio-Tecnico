@@ -9,7 +9,7 @@ package modelo;
  * @author ediss
  */
 public enum Urgencia {
-    
+
     NORMAL, PRIORITARIO, GARANTIA
-    
+
 }

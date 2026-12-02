@@ -9,9 +9,9 @@ package modelo;
  * @author ediss
  */
 public enum Estado {
-    
+
     RECIBIDO, EN_DIAGNOSTICO, LISTO_ENTREGA;
-    
+
     public Estado siguiente() {
         switch (this) {
             case RECIBIDO:
@@ -20,8 +20,7 @@ public enum Estado {
                 return LISTO_ENTREGA;
             default:
                 return null;
+        }
     }
-}
 
-    
 }
